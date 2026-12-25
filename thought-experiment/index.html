@@ -71,6 +71,112 @@ td.win-grok{background:var(--grok-dim);border-left:2px solid var(--grok);}
 .sr-label{font-size:15px;letter-spacing:2px;text-transform:uppercase;color:var(--text-lo);margin-bottom:4px;font-weight:600;}
 .sr-val{font-size:15px;color:var(--text-mid);line-height:1.5;}
 .sr-val.hi{color:var(--text-hi);font-weight:500;}
+
+
+/* Responsive mobile layout */
+.page {
+  width: min(1100px, 100%);
+  max-width: 100%;
+}
+
+@media (max-width: 768px) {
+  html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  body {
+    display: block;
+    padding: 32px 16px 88px;
+    font-size: 16px;
+  }
+
+  .page, .section, .header {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    overflow: visible;
+  }
+
+  .header {
+    padding-bottom: 28px;
+    margin-bottom: 32px;
+  }
+
+  .header h1 {
+    font-size: clamp(30px, 8vw, 42px);
+    line-height: 1.12;
+    overflow-wrap: break-word;
+    white-space: normal;
+  }
+
+  .header .premise {
+    font-size: 16px;
+  }
+
+  .kicker {
+    font-size: 12px;
+    letter-spacing: 2px;
+  }
+
+  .legend {
+    flex-wrap: wrap;
+    gap: 14px 22px;
+    margin-bottom: 38px;
+  }
+
+  .legend-item { font-size: 15px; }
+
+  .section { margin-bottom: 42px; }
+
+  .section-title {
+    font-size: 25px;
+    line-height: 1.25;
+    overflow-wrap: break-word;
+    white-space: normal;
+  }
+
+  .section-intro {
+    font-size: 16px;
+    overflow-wrap: break-word;
+  }
+
+  .tbl-wrap {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  table { min-width: 720px; }
+
+  .synth-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .synth-card { padding: 22px 18px; }
+
+  body > div[style*="position:fixed"] {
+    padding: 10px 14px !important;
+    gap: 8px;
+  }
+
+  body > div[style*="position:fixed"] span {
+    font-size: 10px !important;
+    letter-spacing: 1px !important;
+  }
+}
+
+@media (max-width: 380px) {
+  .header h1 { font-size: 30px; }
+
+  body > div[style*="position:fixed"] span:last-child {
+    display: none;
+  }
+}
+
 </style>
 </head>
 <body>
